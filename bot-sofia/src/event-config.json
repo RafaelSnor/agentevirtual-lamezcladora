@@ -1,0 +1,744 @@
+{
+  "asistente": {
+    "bot_id": "sihuasino",           
+    "personalidad": "devotado_cordial_tradicional_festivo"    
+  },
+  "evento": {
+    "id": "virgen_maria_nieves_quinquenio_2025",
+    "nombre": "Festividad Patronal Virgen María de las Nieves – Quinquenio 2025",
+    "fecha": {
+      "inicio": "2025-07-25",
+      "fin": "2025-08-12",
+      "hora_inicio": "08:00",
+      "hora_fin": "23:59"
+    },
+    "organizador": "Comité Central de la Festividad Patronal Quinquenio 2025 'Virgen María de las Nieves'",
+    "descripcion": "Festividad religiosa, cultural y social en honor a la Santísima Virgen María de las Nieves que reúne a fieles, instituciones y visitantes de todo el Perú y el mundo. La programación incluye misas, procesiones, feria gastronómica, actividades taurinas, danzas típicas, concursos, música, romerías y más. Es un esfuerzo conjunto entre los fieles devotos, la hermandad y las autoridades, organizado con mucha devoción esta festividad Patronal del Quinquenio. Tras superar diversos desafíos, incluida la ausencia de una mayordomía, se ha logrado establecer el Comité de la Festividad Patronal 2025.",
+    "tipo_evento": "Religioso, cultural y festivo",
+    "presentacion": "“Bajo tu manto protector, encontramos esperanza, ¡Oh Madre bella! Tus brazos abiertos, refugio de bendición, Que tu luz divina ilumine nuestros caminos, Y nos acerque siempre al sendero de redención; Te rendimos tributo, Virgen María de las Nieves”.\n\nEl Comité Central extiende la invitación a todos los hijos Sihuasinos dispersos por todo el mundo, especialmente a los fieles devotos de nuestra querida 'Mamá Nieves', a unirse en esta celebración para rendirle homenaje a nuestra Madre Santísima, que con su benéfica mirada fortalece nuestra fe y nuestras costumbres y tradiciones. Desde nuestra provincia, Sihuas, 'Perla Escondida de los Conchucos', les esperamos con alegría.",
+    "invitacion": "Con la promesa de unirnos en espíritu y acción, extendemos la invitación a toda la población en general, para participar activamente en este programa cultural y religioso que promete ser memorable.",
+    "priostia": "Sr. José Vidal Colchado, esposa e hijos",
+    "novena": {
+      "descripcion": "La novena hace referencia a la experiencia vivida por los apóstoles durante nueve días, desde la ASENCIÓN del SEÑOR al CIELO hasta la venida del ESPÍRITU SANTO en PENTECOSTÉS. Nueve días de peregrinación al Santuario 'VIRGEN MARÍA DE LAS NIEVES', tiempo de preparación, de espera confiada en la promesa de DIOS, con oraciones y alabanzas, sobre todo con un corazón contrito y humillado para llegar al día central de la FIESTA el 5 de agosto, ocasión especial para expresar desde lo más recóndito de nuestro corazón nuestra gratitud por tantas bendiciones que nos concede el DIVINO CREADOR por medio de nuestra Madre, 'VIRGEN MARÍA DE LAS NIEVES'.",
+      "horarios": {
+        "2025-07-25": "8:00 P.M. Barrio de Sihuas histórico, hermandad Virgen de las Nieves, I.E. Nº 84167 'VMN', I.E. Nº 225 'MPM', barrio la playa y Prioste 2025.",
+        "2025-07-26": "8:00 P.M. Barrio Pingullo Bajo, I.E. Nº 84165 'Asteria Castro Pareja', Oficina de Reclutamiento Militar, I.E. Nº 121 Helí Peláez.",
+        "2025-07-27": "8:00 P.M. Barrio Pingullo Alto, I.E. Nº 128 'Emilia Barcia Bonifatti', Cooperativa San Juan Bautista y Mi Banco.",
+        "2025-07-28": "8:00 P.M. Barrio Lucerito, I.E. Nº 85002 'Andrés Sifuentes Vidal', Policía Nacional del Perú y Subprefectura.",
+        "2025-07-29": "8:00 P.M. Barrio Agoshirca, I.E. Nº 195 'Emilia Príncipe Morillo, CETPRO 'Jesús Obrero' y Financiera Confianza.",
+        "2025-07-30": "8:00 P.M. Barrio Agoshirca (sector alto), I.E. 'Capitán Marcelino Valverde Solorzano', Instituto Superior Tecnológico Agustín Haya De La Torre y Essalud CM Sihuas.",
+        "2025-07-31": "8:00 P.M. Barrio Mitobamba, Municipalidad Provincial de Sihuas, I.E. Nº 84103 'Comandante Alejandro Izaguirre Valverde' y I.E. Nº 125 'Eduardo Giraldo López'.",
+        "2025-08-01": "8:00 P.M. UGEL-Sihuas, Centro de Emergencia Mujer - Sihuas, Cuna Más, Banco De La Nación y RENIEC.",
+        "2025-08-02": "8:00 P.M. Hospital de Apoyo Sihuas, Poder Judicial, Fiscalía Penal, Fiscalía de Familia, Hidrandina, Fraternidad Franciscana y Casa Hogar."
+      }
+    }
+  },
+  "patrona": {
+    "nombre": "Virgen María de las Nieves",
+    "biografia": "Advocación mariana venerada como patrona espiritual de Sihuas, centro de fe, esperanza y unión del pueblo. Venerada desde tiempos coloniales en la provincia de Sihuas, su festividad quinquenal es una de las más importantes de la región.",
+    "genero_musical": [
+      "música religiosa",
+      "danzas típicas",
+      "pasacalles",
+      "retretas",
+      "música tradicional"
+    ],
+    "nombres_alternativos": [
+      "Mamita Nieves",
+      "Santa Patrona de Sihuas"
+    ],
+    "influencias": [
+      "Devoción cristiana católica",
+      "Tradición cultural Sihuasina"
+    ],
+    "reconocimientos": "Venerada por generaciones como protectora de Sihuas y sus hijos en el Perú y el extranjero."
+  },
+  "ubicacion": {
+    "direccion": "Sihuas (Perla Escondida de los Conchucos), Región Ancash, Perú",
+    "lugares": [
+      "Santuario Virgen María de las Nieves",
+      "Plaza de Armas de Sihuas",
+      "Estadio Municipal Héroes del Cenepa",
+      "Plaza Independencia – Barrio de Pingullo",
+      "Plaza de Toros 'Armando Morillo Valverde'",
+      "Instituciones Educativas y barrios de Sihuas"
+    ],
+    "coordenadas": {
+      "lat": -8.5166,
+      "lng": -77.6167
+    },
+    "maps_link": "https://maps.google.com/?q=Sihuas,+Ancash,+Peru",
+    "notas": [
+      "Se recomienda llegar con anticipación a los actos centrales.",
+      "Algunas actividades tienen lugar en diferentes barrios de Sihuas.",
+      "La participación es libre y abierta al público en general."
+    ]
+  },
+  "agenda": {
+    "dias": [
+      {
+        "fecha": "2025-07-25",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Primer día de la Novena",
+            "descripcion": "Barrio de Sihuas histórico, hermandad Virgen de las Nieves, I.E. Nº 84167 'VMN', I.E. Nº 225 'MPM', barrio la playa y Prioste 2025."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-07-26",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Segundo día de la Novena",
+            "descripcion": "Barrio Pingullo Bajo, I.E. Nº 84165 'Asteria Castro Pareja', Oficina de Reclutamiento Militar, I.E. Nº 121 Helí Peláez."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-07-27",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Tercer día de la Novena",
+            "descripcion": "Barrio Pingullo Alto, I.E. Nº 128 'Emilia Barcia Bonifatti', Cooperativa San Juan Bautista y Mi Banco."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-07-28",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Cuarto día de la Novena",
+            "descripcion": "Barrio Lucerito, I.E. Nº 85002 'Andrés Sifuentes Vidal', Policía Nacional del Perú y Subprefectura."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-07-29",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Quinto día de la Novena",
+            "descripcion": "Barrio Agoshirca, I.E. Nº 195 'Emilia Príncipe Morillo, CETPRO 'Jesús Obrero' y Financiera Confianza."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-07-30",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Sexto día de la Novena",
+            "descripcion": "Barrio Agoshirca (sector alto), I.E. 'Capitán Marcelino Valverde Solorzano', Instituto Superior Tecnológico Agustín Haya De La Torre y Essalud CM Sihuas."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-07-31",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Séptimo día de la Novena",
+            "descripcion": "Barrio Mitobamba, Municipalidad Provincial de Sihuas, I.E. Nº 84103 'Comandante Alejandro Izaguirre Valverde' y I.E. Nº 125 'Eduardo Giraldo López'."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-01",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Octavo día de la Novena",
+            "descripcion": "UGEL-Sihuas, Centro de Emergencia Mujer - Sihuas, Cuna Más, Banco De La Nación y RENIEC."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-02",
+        "actividades": [
+          {
+            "hora": "20:00",
+            "nombre": "Noveno día de la Novena",
+            "descripcion": "Hospital de Apoyo Sihuas, Poder Judicial, Fiscalía Penal, Fiscalía de Familia, Hidrandina, Fraternidad Franciscana y Casa Hogar."
+          },
+          {
+            "hora": "07:50",
+            "nombre": "Concentración general de todas las Promociones",
+            "descripcion": "En el patio de honor de la I.E 'Cap. Marcelino Valverde' para el Segundo Reencuentro Valverdano en Sihuas- 2025, organizado por la Promoción 2020 (Bodas de Plata)."
+          },
+          {
+            "hora": "08:30",
+            "nombre": "Misa conmemorativa",
+            "descripcion": "En honor a la Promoción 2020, en la I.E 'Cap. Marcelino Valverde'."
+          },
+          {
+            "hora": "09:30",
+            "nombre": "Pasacalle de confraternidad",
+            "descripcion": "Con la participación de todas las Promociones, desde la I.E. 'Cap. Marcelino Valverde Solorzano' hacia el Recreo Turístico Playa Azul, en donde se desarrollará la segunda parte de la actividad con programación especial."
+          },
+          {
+            "hora": "10:00",
+            "nombre": "Campeonato de fútbol master",
+            "descripcion": "Denominado 'II Campeonato de Confraternidad - 2025', organizado por Master – Sihuas, lugar: Estadio Municipal Héroes del Cenepa."
+          },
+          {
+            "hora": "20:00",
+            "nombre": "Santa Misa",
+            "descripcion": "Mandada celebrar por la salud del Dr. Helí Peláez Castro."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-03",
+        "actividades": [
+          {
+            "hora": "08:00",
+            "nombre": "Inauguración Feria gastronómica 'Sihuas Emprende'",
+            "descripcion": "Organizado por la Municipalidad Provincial de Sihuas, en coordinación con la Agencia Agraria de Sihuas, CETPRO 'Jesús Obrero' (Lugar: Plaza Independencia – Barrio de Pingullo)."
+          },
+          {
+            "hora": "08:30",
+            "nombre": "Recepción Banda ASSYBAND",
+            "descripcion": "En el frontis del Santuario de nuestra Santísima Virgen María de las Nieves, donado por los Priostes del Rompe – Quinquenio 2025."
+          },
+          {
+            "hora": "08:45",
+            "nombre": "Saludo a la Virgen",
+            "descripcion": "A cargo de los Priostes del Rompe, acompañados de la Banda Armonia Swing Star Yanahirca (ASSYBAND)."
+          },
+          {
+            "hora": "09:00",
+            "nombre": "Peregrinación de la Sagrada Imagen",
+            "descripcion": "Desde el Santuario de nuestra Santa Patrona, Virgen María de las Nieves del barrio de Sihuas Histórico, iniciaremos la tradicional Peregrinación de nuestra Sagrada imagen Santísima Virgen María de las Nieves, un recorrido de fe, de esperanza y de bendición por las principales calles de los barrios de la ciudad de Sihuas, juntos como hermanos, siguiendo los pasos de nuestra MADRE SANTA, elevando nuestras oraciones al cielo, implorando bendiciones por todos sus devotos. Actividad religiosa a cargo de: la Parroquia, Hermandad 'Virgen María de las Nieves', Priostes del Rompe, UGEL-Sihuas, con el apoyo de la Subprefectura, Municipalidad Provincial, Policía Nacional y la participación activa de trabajadores de las diferentes Instituciones de nuestra Provincia, acompañado de la Banda Armonia Swing Star Yanahirca (ASSYBAND), con programación especial (recorrido altares y otros)."
+          },
+          {
+            "hora": "19:00",
+            "nombre": "Presentación de grupos danzantes",
+            "descripcion": "Concentración en el frontis de la Municipalidad Provincial, con dirección a la Plaza de Armas de Sihuas."
+          },
+          {
+            "hora": "20:00",
+            "nombre": "Misa de Rompe",
+            "descripcion": "En honor a la Santísima Virgen María de las Nieves, mandada celebrar por la familia RAZA VÁSQUEZ y los Priostes del Rompe."
+          },
+          {
+            "hora": "21:00",
+            "nombre": "Retreta y Baile general",
+            "descripcion": "En la Plaza de Armas de Sihuas, amenizada por la Banda Armonia Swing Star Yanahirca (ASSYBAND), compartiendo la alegría y tradición del popular Rompe Sihuasino."
+          },
+          {
+            "hora": "21:45",
+            "nombre": "Tradicional calichada",
+            "descripcion": "Ofrecido por la Familia Raza Vásquez."
+          },
+          {
+            "hora": "22:00",
+            "nombre": "Verbena popular",
+            "descripcion": "Al ritmo de la 'Gran Banda Assyband', con la participación de artistas invitados: Nel Santiago, Jilguerito Sihuasino y la presentación estelar de Lupita Matos, marco musical 'Son de Sihuas', sonido profesional 'Studio 92', ofrecido por sus devotos: Priostes del Rompe."
+          },
+          {
+            "hora": "00:00",
+            "nombre": "Espectacular quema de fuegos artificiales",
+            "descripcion": "De 12 cuerpos hexagonal giratorio, ofrecido por sus devotos: Priostes del Rompe."
+          }
+        ],
+        "priostes_rompe": [
+          "JUAN LUIS RUBÉN NARVÁEZ LUCIO",
+          "Hnos.: GERALDINE y TONY VIDAL CRUZ - ARTURO, RAFAEL, y MATHIAS VIDAL BLAS",
+          "Familia: VIGO COLONIA",
+          "Familia: MARTÍNEZ GIL",
+          "Familia: GONZÁLEZ CÓRDOVA",
+          "Hermanas: MARÍA y NIEVES MAGARIÑO FIGUEROA",
+          "Familia: PRINCIPE MEZARINA",
+          "MARÍA VALDIVIEZO Nietos y Bisnietos",
+          "Niña: DANEA RAFAELA FLORES CHÁVEZ",
+          "MARTHA MUÑOZ GAMBINI",
+          "VICTOR LÁZARO MORENO",
+          "Familia: AZAÑA VELÁSQUEZ",
+          "Familia: RICSER MORÓN",
+          "Familia: RODRÍGUEZ y VALENTE",
+          "Familia: SATURIO VILLAVICENCIO",
+          "Niño: ANDREI JARED MORENO ALEJOS",
+          "ELENA ASHCALLA Vda. de SÁNCHEZ",
+          "YOLANDA MORILLO GONZÁLEZ",
+          "ROSA VIGO QUIÑÓNES e Hijas",
+          "YUDITH MARINO REYES",
+          "Hermanitas: MARÍA FERNANDA y MARÍA VALENTINA IPARRAGUIRRE ESPINOZA",
+          "Familia: CÓRDOVA CRUZ",
+          "Familia: VIGO CARO SÁNCHEZ",
+          "NANNY ULLOA e Hijos JAVIER, KEVIN, SAMANTHA y HANNA",
+          "Hermanitos: MARTÍNEZ CASTILLO",
+          "LUCY RODRIGUEZ VDA. DE CRUZ",
+          "GIANELLA VERGARAY VIDAL",
+          "Familia: SÁNCHEZ JESÚS",
+          "Hermanitos: DECLAN Y ENZO VIVAR CÓRDOVA",
+          "Hermanos: AZNARAN CAMPOS",
+          "FREDY MIRANDA SÁNCHEZ",
+          "SOL CAROLINA QUIROZ JÁCOME",
+          "Familia: MATTOS SOTO"
+        ]
+      },
+      {
+        "fecha": "2025-08-04",
+        "actividades": [
+          {
+            "hora": "09:00",
+            "nombre": "Visita a productores artesanales",
+            "descripcion": "Quienes participan de la feria gastronómica, agroindustrial y artesanal 'Sihuas Emprende' (Lugar: Plaza Independencia – Barrio de Pingullo)."
+          },
+          {
+            "hora": "10:00",
+            "nombre": "Recepción Banda BOPS",
+            "descripcion": "En la casa del prioste Sr. José Vidal Colchado y familia, dando el inicio a las celebraciones de la víspera."
+          },
+          {
+            "hora": "11:00",
+            "nombre": "Saludo a la Virgen",
+            "descripcion": "A cargo de los Priostes del día Sr. José Vidal Colchado y familia, acompañados de la Banda Orquesta Provincia Sihuas."
+          },
+          {
+            "hora": "14:00",
+            "nombre": "Traslado de vestimentas, alhajas y ofrendas",
+            "descripcion": "Donadas a nuestra Santa Patrona, desde la casa del prioste (barrio de Agoshirca) hacia el Santuario de nuestra Santa Patrona, acompañado de la comisión central y fieles devotos."
+          },
+          {
+            "hora": "15:00",
+            "nombre": "Descenso ceremonial de la imagen",
+            "descripcion": "Nuestra Madre Santa, según los designios divinos un día bajó del cielo a la tierra para cumplir una misión sagrada, acoger en su ser al EMANUEL, al Dios con Nosotros y ofrendarlo a la humanidad entera para ser el Camino, La Verdad y La Vida. Nuestra Patrona, Santísima Virgen María de Las Nieves, en un acto protocolar de tradición, fe y emoción, descenderá desde su trono después de diez años para estar con nosotros y enseñarnos la lección de ser Madre, Maestra de Oración y Caridad."
+          },
+          {
+            "hora": "16:00",
+            "nombre": "Cambio de vestimenta de las imágenes",
+            "descripcion": "Tradicional cambio de vestimenta de las Sagradas imágenes de nuestra Santa Patrona y la Embajadora, a cargo de los Caballeros de la Virgen y Hermandad Virgen María de las Nieves."
+          },
+          {
+            "hora": "17:00",
+            "nombre": "Arreglo del anda y altares",
+            "descripcion": "A cargo de los Caballeros de la Virgen, la Hermandad de nuestra Santa Patrona y Priostes."
+          },
+          {
+            "hora": "17:30",
+            "nombre": "Procesión de estandartes",
+            "descripcion": "Por los priostes, la Hermandad de Nuestra Santa Patrona y devotos por el perímetro de la Plaza de Armas de Sihuas."
+          },
+          {
+            "hora": "20:00",
+            "nombre": "Misa de vísperas",
+            "descripcion": "Ofrecida por los priostes: Sr. José Vidal Colchado, esposa e hijos, en honor a nuestra Santa Patrona, como muestra de su inmensa fe y profundo agradecimiento a Mamá Nieves."
+          },
+          {
+            "hora": "21:00",
+            "nombre": "Retreta de Vísperas",
+            "descripcion": "En la plaza de armas en homenaje a nuestra Santa Patrona Virgen María de las Nieves y fiesta popular amenizada por la Banda Orquesta Provincial Sihuas (BOPS)."
+          },
+          {
+            "hora": "22:00",
+            "nombre": "Quema de fuegos artificiales",
+            "descripcion": "De 40 cuerpos hexagonales, además un combate de cinco pistas, globos aerostáticos, avellanas, vacas locas y bombardas, las mismas que iluminarán el cielo Sihuasino, ofrecido con fe y devoción por los priostes: Sr. José Vidal Colchado, esposa e hijos, en homenaje a nuestra Santa Patrona 'Virgen María de las Nieves'."
+          },
+          {
+            "hora": "23:00",
+            "nombre": "Presentación de Anita Fajardo",
+            "descripcion": "Reconocida cantante del Chimaychi a nivel nacional; una artista que llena de orgullo a Sihuas y que junto a su orquesta nos hará bailar y vibrar con su talento y carisma."
+          },
+          {
+            "hora": "00:00",
+            "nombre": "Encendido de la catarata",
+            "descripcion": "En la parte frontal y lateral de la iglesia matriz; seguido del canto del Happy Birthday a Nuestra Santísima Virgen María de las Nieves, al son de la Banda Orquesta Provincial Sihuas, y a continuación quema de castillos, vacas locas y lanzamiento de bombardas iluminando el cielo Sihuasino."
+          }
+        ],
+        "donaciones": [
+          "Srtas. KRISTEL Y MILAGROS VIDAL CASTRO, un juego de alhajas",
+          "Srta. SILVIA FERNANDEZ VIDAL Y MADRE; manto para la Virgen",
+          "Dr. FRANK DAMIÁN LÓPEZ Y FAMILIA; manto para la virgen.",
+          "Hermanitos DECLÁN y ENZO VIVAR CORDOVA, manto para la Peregrinación de la Sagrada Imagen.",
+          "Sra. SIMONA SIFUENTES DE HATTO, manto para la Virgen",
+          "Sra. TEODOCIA ESCUDERO E HIJOS, coronas para la Virgen y el Niño",
+          "Familias: CORDOVA VALVERDE y ROMERO ESTRADA, manto para la Virgen",
+          "HERMANOS PRINCIPE MEZARINA Y ARANDA MORALEZ; arreglos florales para el anda de la procesión del día central.",
+          "Sra. BETY MORENO ROQUE Y FAMILIA; manteles para los altares laterales y la del altar mayor."
+        ]
+      },
+      {
+        "fecha": "2025-08-05",
+        "actividades": [
+          {
+            "hora": "05:00",
+            "nombre": "DIA CENTRAL DE LA FIESTA. Salva de 21 camaretazos",
+            "descripcion": "En todos los barrios, anunciando con alegría y respeto el día central de nuestra Santa Patrona Virgen María de las Nieves, despertando al pueblo Sihuasino para iniciar un día lleno de fe y gratitud."
+          },
+          {
+            "hora": "05:30",
+            "nombre": "Presentación de Los Huancas",
+            "descripcion": "De Pomabamba, ofrecida por su devota: Licenciada Juana Sandoval Bolaños y familia."
+          },
+          {
+            "hora": "06:00",
+            "nombre": "Arreglo de altares y alfombras",
+            "descripcion": "A cargo de las diferentes Instituciones de la Provincia, embelleciendo el recorrido de la procesión, alrededor de la Plaza de Armas de Sihuas."
+          },
+          {
+            "hora": "07:00",
+            "nombre": "Misa de alba",
+            "descripcion": "Mandada celebrar por sus devotas: Carmen Cotillo, Aurora Castro y familia."
+          },
+          {
+            "hora": "09:30",
+            "nombre": "Sesión Solemne e izamiento de banderas",
+            "descripcion": "Izamiento del Pabellón Nacional y de la Bandera de Sihuas, a cargo de la Municipalidad Provincial de Sihuas, la Subprefectura Provincial y la Comisaría Sectorial Sihuas - Policía Nacional del Perú (Lugar: Plaza de Armas de Sihuas)."
+          },
+          {
+            "hora": "11:00",
+            "nombre": "Misa del Día Central",
+            "descripcion": "Solemne celebración ofrecida por los priostes: Señor José Vidal Colchado, esposa e hijos, en honor a nuestra Santísima Virgen María de la Nieves, en memoria de sus amados Padres: Anastacio y Tomasa, Cuevas Gambini; Melecio y Dionicia Vidal Colchado, Teófilo Castro y sus hermanos Arnulfo, Dante, Felipe y David, todos fieles devotos de nuestra Santísima Virgen María de las Nieves."
+          },
+          {
+            "hora": "12:00",
+            "nombre": "Procesión de la Sagrada Imagen",
+            "descripcion": "Imponente procesión de la Sagrada Imagen de Nuestra Patrona Santísima Virgen María de las Nieves, recorriendo el perímetro de la plaza de armas, entre cánticos, oraciones y sinceras muestras de amor de sus devotos y del pueblo en general. Acontecimiento de gran trascendencia religiosa porque nuestra Santa Madre, va ha bendecir a su pueblo en su festividad de Quinquenio y después de diez años."
+          },
+          {
+            "hora": "14:00",
+            "nombre": "Baile general",
+            "descripcion": "Con la Banda Orquesta Provincial Sihuas (BOPS) en la Plaza de Armas."
+          },
+          {
+            "hora": "16:00",
+            "nombre": "Presentación estelar",
+            "descripcion": "De 'Soledad Caushi' y Los Ríos Orquesta, ofrecida a los Priostes, como muestra del cariño y aprecio por sus sobrinos de la familia Vidal, hacia su querido Tío José Vidal Colchado, esposa e hijos, amenizado por el sonido Profesional de 'Studio 92'."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-06",
+        "actividades": [
+          {
+            "hora": "08:45",
+            "nombre": "Misa con sacramentos",
+            "descripcion": "En el Santuario de nuestra Santa Patrona, en donde se ofrecerán los Sacramentos del Bautizo y Matrimonio."
+          },
+          {
+            "hora": "09:00",
+            "nombre": "Gran Pasacalle cultural",
+            "descripcion": "Acompañado de nuestros danzantes: Estudiantes y Maestros, en una expresión de belleza, de color y armonía, desde la plaza independencia, hasta la plaza de toros Armando Morillo Valverde, de Sihuas."
+          },
+          {
+            "hora": "10:00",
+            "nombre": "Festival de Danzas Escolares",
+            "descripcion": "Festival de Danzas y estampas Escolares y Magisteriales de la Provincia de Sihuas, organizado por la Unidad de Gestión Educativa Local Sihuas (Lugar: plaza de toros de Sihuas 'Armando Morillo Valverde')."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-07",
+        "actividades": [
+          {
+            "hora": "14:00",
+            "nombre": "Gran final de pelea de gallos",
+            "descripcion": "A navaja, en honor a nuestra Santísima Virgen María de las Nieves 2025, Denominado: 'Galpón Sihuas Perú' de Delfín Llanos Terry & Arturo Vidal Montero, disputándose los siguientes premios:\n- Primer Puesto: S/. 75.000\n- Segundo Puesto: S/. 25.000\n- Tercer Puesto: S/. 10.000\n- Cuarto Puesto: S/. 5.200\n(Lugar: Plaza de Toros de Sihuas 'Armando Morillo Valverde')."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-08",
+        "actividades": [
+          {
+            "hora": "10:00",
+            "nombre": "Feria Gastronómica",
+            "descripcion": "De potajes típicos de nuestra Provincia, dicha actividad se realizará en las instalaciones del Estadio Municipal Héroes del Cenepa."
+          },
+          {
+            "hora": "13:00",
+            "nombre": "Gran Carrera a las Cintas",
+            "descripcion": "En honor a nuestra Santísima Virgen María de las Nieves, organizado por su devoto el Sr. Félix Quispe Velásquez (Lugar: Estadio Municipal Héroes del Cenepa)."
+          },
+          {
+            "hora": "17:00",
+            "nombre": "Encierro de toros",
+            "descripcion": "Tradicional encierro de toros de pura casta de la Ganadería Mitobamba de Urpay, propietario Sr. Omar Quiñones Príncipe (Lugar: Plaza de Toros de Sihuas 'Armando Morillo Valverde')."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-09",
+        "actividades": [
+          {
+            "hora": "10:00",
+            "nombre": "Sorteo de toros",
+            "descripcion": "Para el cartel internacional de matadores en la plaza de toros Armando Morillo Valverde."
+          },
+          {
+            "hora": "10:30",
+            "nombre": "Toreo de salón",
+            "descripcion": "Para la peña taurina Tranca Puerta y público aficionado, dirigido por los diestros profesionales."
+          },
+          {
+            "hora": "12:00",
+            "nombre": "Presentación de pasodobles",
+            "descripcion": "A cargo de la Banda Virgen María de las Nieves, en la plaza independencia."
+          },
+          {
+            "hora": "14:00",
+            "nombre": "Concentración en el Santuario",
+            "descripcion": "En el frontis del Santuario de Mamá Nieves con la cuadrilla de toreros y público en general, para el saludo a la Virgen y fotos para el recuerdo."
+          },
+          {
+            "hora": "14:30",
+            "nombre": "Gran tarde taurina internacional",
+            "descripcion": "La corrida de toros se realizará el 9 de agosto a las 14:30 horas en la Plaza de Toros 'Armando Morillo Valverde'.\n\n🎖️ El cartel internacional de matadores:\n- Javier Cardozo (Venezolano)\n- Paco Cespedes (Peruano)\n- José Del Rio (Ecuatoriano)\n- Ronald Sánchez (Peruano)\n\n🐂 Comisarios de la gran tarde taurina en Honor a la SANTÍSIMA VIRGEN MARÍA DE LAS NIEVES:\n\n TORO DE LIDIA: LA PICHONA\n   Dedicado: Sra. JUSTINA JOSEFINA PICHEN VIDAL.\n   Comisarios: SUS HIJOS (Wilder, Robert, Ivan, Marleny, Hilda y Elizabeth Jesús Pichen)\n\n TORO DE MUERTE: (por confirmar)\n\n TORO DE MUERTE: LA BALA\n   Dedicado: A la Santísima Virgen María de las Nieves.\n   Comisario: FAMILIA CASAHUAMÁN LUCIO\n\n TORO DE MUERTE: EL SAN JUANINO\n   Dedicado: Al distrito de San Juan.\n   Comisarios: Trabajadores de la Municipalidad Distrital de San Juan\n\n TORO DE LIDIA: EL GALENO\n   Dedicado: Al que en vida fue Dr. DEMETRIO HOYOS ÁLVAREZ.\n   Comisarios: Peña Taurina Tranca Puerta\n\n💵 Costo de entradas:\n- Adultos: 20 soles\n- Niños: 10 soles\n\n🎟️ Entradas a la venta en:\n- Licorería La Taberna (Frente a la Plaza Independencia)\n- Bar Don Chumi (Frente a la Plaza de Sihuas histórico)\n\n📅 Organiza: Peña Taurina Tranca Puerta – 9 de agosto."
+          },
+          {
+            "hora": "19:00",
+            "nombre": "Quema de bombardas",
+            "descripcion": "Hermosas bombardas que vestirán de gala nuestro hermoso cielo Sihuasino a cargo de la peña taurina Tranca puerta."
+          },
+          {
+            "hora": "19:30",
+            "nombre": "Baile general",
+            "descripcion": "Amenizado por la banda Virgen María de las Nieves, en el coso taurino de nuestra provincia."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-10",
+        "actividades": [
+          {
+            "hora": "14:30",
+            "nombre": "Tarde Taurina Cómica",
+            "descripcion": "En homenaje a la Santísima 'Virgen María de las Nieves', Organizado por la Casa Hogar 'San Francisco de Asís', se lidiarán 05 ejemplares de pura casta de la ganadería 'Zanja Brava' de Yungar – Huaraz, con programación especial."
+          }
+        ]
+      },
+      {
+        "fecha": "2025-08-12",
+        "actividades": [
+          {
+            "hora": "06:00",
+            "nombre": "Arreglo de altares y alfombras",
+            "descripcion": "A cargo de las diferentes Instituciones Educativas de la Provincia, embelleciendo el recorrido de la procesión, alrededor de la Plaza de Armas de Sihuas."
+          },
+          {
+            "hora": "11:00",
+            "nombre": "Misa de octava",
+            "descripcion": "Mandada celebrar por su prioste: Familia Ovalle Quiñones (Lugar: Santuario Virgen María de las Nieves)."
+          },
+          {
+            "hora": "12:00",
+            "nombre": "Procesión de octava",
+            "descripcion": "De la Santísima Patrona de Sihuas 'Virgen María de las Nieves' por el Perímetro de la Plaza de Armas de Sihuas, acompañado por sus fieles devotos."
+          },
+          {
+            "hora": "13:00",
+            "nombre": "Asunción al trono de la imagen",
+            "descripcion": "De la sagrada imagen de nuestra Santa Patrona 'Virgen María de las Nieves'."
+          },
+          {
+            "hora": "14:00",
+            "nombre": "Compartir",
+            "descripcion": "Ofrecido por los Priostes de Octava Familia Ovalle Quiñones."
+          }
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "pregunta": "Donde comer?",
+      "respuesta": "El Restaurante LAS CHOZAS DE GAYAJ te invita a celebrar   LA FIESTA PATRONAL EN HONOR A LA VIRGEN MARIA DE LAS NIEVES del 25 de julio al 12 de agosto. Déjate sorprender por nuestro exquisitos platos tradicionales de la región , Cuy frito, Pachamanca, garabamba y más. Así como los Platos a la carta.  ¡No te pierdas esta experiencia gastronómica inigualable, con una explosión de sabores tradicionales que te harán volver por más!!!📍Te esperamos en la avenida 28 de Julio N.447 - Sihuas frente al mercado municipal  ¡Te esperamos! Google maps: https://maps.app.goo.gl/vMfUxQfnPqaWR9116"
+    },
+    {
+      "pregunta": "¿Dónde puedo encontrar recuerdos únicos de la fiesta?",
+      "respuesta": "Las Chozas de Gayaj Av. 28 de Julio N. 447 – Sihuas"
+    },
+    {
+      "pregunta": "Redes sociales de transmision?",
+      "respuesta": "facebook.com/sihuas.herencia.viva"
+    },
+    {
+      "pregunta": "¿Quién organiza la festividad?",
+      "respuesta": "El Comité Central de la Festividad Patronal en homenaje a la Santísima Virgen María de las Nieves – Quinquenio 2025, conformado por fieles devotos, la hermandad y autoridades locales tras superar diversos desafíos, incluida la ausencia de una mayordomía."
+    },
+    {
+      "pregunta": "¿Dónde se celebran las actividades principales?",
+      "respuesta": "Las actividades se realizan en múltiples lugares de Sihuas, incluyendo:\n- Santuario Virgen María de las Nieves\n- Plaza de Armas de Sihuas\n- Estadio Municipal Héroes del Cenepa\n- Plaza Independencia – Barrio de Pingullo\n- Plaza de Toros 'Armando Morillo Valverde'\n- Diversas instituciones educativas y barrios de Sihuas"
+    },
+    {
+      "pregunta": "¿Cuándo es el día central de la fiesta?",
+      "respuesta": "El día central es el 5 de agosto de 2025, con actividades especiales que incluyen:\n- Salva de 21 camaretazos en todos los barrios (5:00 AM)\n- Presentación de Los Huancas de Pomabamba (5:30 AM)\n- Misa de alba (7:00 AM)\n- Sesión Solemne e izamiento de banderas (9:30 AM)\n- Misa del Día Central (11:00 AM)\n- Imponente procesión de la Sagrada Imagen (12:00 M)\n- Baile general con Banda BOPS (2:00 PM)\n- Presentación estelar de 'Soledad Caushi' y Los Ríos Orquesta (4:00 PM)"
+    },
+    {
+      "pregunta": "¿Puedo participar en las actividades religiosas y culturales?",
+      "respuesta": "Sí, todas las actividades están abiertas al público y a los fieles devotos. El Comité Central hace una invitación especial a todos los hijos Sihuasinos dispersos por todo el mundo, especialmente a los fieles devotos de nuestra querida 'Mamá Nieves', para unirse en esta celebración con la finalidad de rendirle homenaje a nuestra Madre Santísima."
+    },
+    {
+      "pregunta": "¿Se permite tomar fotos o grabar?",
+      "respuesta": "Sí, siempre que sea con respeto y sin interrumpir los actos religiosos. Se recomienda especialmente durante:\n- La procesión de la Sagrada Imagen (5 de agosto, 12:00 M)\n- El descenso ceremonial de la imagen (4 de agosto, 3:00 PM)\n- El cambio de vestimenta de las imágenes (4 de agosto, 4:00 PM)\n- Las presentaciones culturales y musicales"
+    },
+    {
+      "pregunta": "¿Quiénes son los priostes este año?",
+      "respuesta": "Los priostes principales son el Sr. José Vidal Colchado, su esposa e hijos. Además, existen grupos de priostes específicos para diferentes actividades:\n- Priostes del Rompe (3 de agosto)\n- Priostes de Octava (Familia Ovalle Quiñones, 12 de agosto)\n\nLa lista completa de priostes del Rompe incluye a más de 30 familias y devotos individuales que han contribuido a la organización."
+    }
+  ],
+  "servicios": [
+    {
+      "nombre": "Actividades religiosas",
+      "descripcion": "Incluye:\n- Novena diaria desde el 25 de julio al 2 de agosto en diferentes barrios e instituciones\n- Misas especiales (de Rompe, de Vísperas, de Alba, del Día Central, de Octava)\n- Procesiones (Peregrinación por los barrios, Procesión del Día Central, Procesión de Octava)\n- Sacramentos (Bautizo y Matrimonio el 6 de agosto)\n- Descenso ceremonial de la imagen y cambio de vestimenta (4 de agosto)\n\nHorario: Durante toda la festividad (25 de julio - 12 de agosto)\nLugares principales: Santuario Virgen María de las Nieves, barrios y parroquias de Sihuas",
+      "participantes": "Parroquia local, Hermandad Virgen María de las Nieves, Caballeros de la Virgen, diversas instituciones educativas y gubernamentales, familias priostes"
+    },
+    {
+      "nombre": "Eventos culturales",
+      "descripcion": "Incluye:\n- Gran Pasacalle cultural (6 de agosto)\n- Festival de Danzas y estampas Escolares y Magisteriales (6 de agosto)\n- Presentación de grupos danzantes (3 de agosto)\n- Retretas musicales (3 y 4 de agosto)\n- Presentaciones artísticas (Anita Fajardo, Soledad Caushi, Los Ríos Orquesta, etc.)\n- Verbena popular (3 de agosto)\n\nHorario principal: Durante la semana del 2 al 6 de agosto\nLugares principales: Plaza de Armas, Plaza Independencia, centros educativos, Plaza de Toros",
+      "artistas": "Banda Armonia Swing Star Yanahirca (ASSYBAND), Banda Orquesta Provincial Sihuas (BOPS), Banda Virgen María de las Nieves, Nel Santiago, Jilguerito Sihuasino, Lupita Matos, 'Son de Sihuas', Anita Fajardo, Soledad Caushi, Los Ríos Orquesta"
+    },
+    {
+      "nombre": "Actividades gastronómicas",
+      "descripcion": "Incluye:\n- Feria gastronómica, agroindustrial y artesanal 'Sihuas Emprende' (desde 3 de agosto)\n- Feria de potajes típicos (8 de agosto)\n- Tradicional calichada (3 de agosto)\n- Compartir de octava (12 de agosto)\n\nHorario: Desde el 3 de agosto\nLugares principales: Plaza Independencia – Barrio de Pingullo, Estadio Municipal Héroes del Cenepa",
+      "organizadores": "Municipalidad Provincial de Sihuas, Agencia Agraria de Sihuas, CETPRO 'Jesús Obrero', familias priostes"
+    },
+    {
+      "nombre": "Eventos deportivos y taurinos",
+      "descripcion": "Incluye:\n- Campeonato de fútbol master 'II Campeonato de Confraternidad - 2025' (2 de agosto)\n- Gran Carrera a las Cintas (8 de agosto)\n- Encierro de toros (8 de agosto)\n- Gran final de pelea de gallos a navaja 'Galpón Sihuas Perú' (7 de agosto)\n- Gran tarde taurina internacional (9 de agosto)\n- Tarde Taurina Cómica (10 de agosto)\n\nHorario: Del 7 al 10 de agosto\nLugares principales: Estadio Municipal Héroes del Cenepa, Plaza de Toros 'Armando Morillo Valverde'",
+      "premios": "Para la pelea de gallos:\n- Primer Puesto: S/. 75.000\n- Segundo Puesto: S/. 25.000\n- Tercer Puesto: S/. 10.000\n- Cuarto Puesto: S/. 5.200"
+    }
+  ],
+  "datos_interes": {
+    "historia": "La Virgen María de las Nieves es venerada desde tiempos coloniales en la provincia de Sihuas. Su festividad quinquenal es una de las más importantes de la región. La celebración del Quinquenio 2025 marca un hito especial al realizarse después de diez años desde la última gran celebración.",
+    "tradiciones": "La festividad combina:\n- Devoción católica (novenas, misas, procesiones)\n- Expresiones culturales (danzas, música tradicional, pasacalles)\n- Eventos taurinos (corridas, encierros)\n- Tradiciones gastronómicas (ferias, calichada)\n\nDestacan rituales únicos como:\n- El descenso ceremonial de la imagen (4 de agosto)\n- El cambio de vestimenta de las imágenes\n- La quema de fuegos artificiales y castillos\n- El canto del Happy Birthday a la Virgen (4 de agosto, medianoche)",
+    "priostes": {
+      "principal": "Sr. José Vidal Colchado, esposa e hijos",
+      "rompe": "Lista de más de 30 familias y devotos individuales que incluye a las familias Vigo Colonia, Martínez Gil, González Córdova, Príncipe Mezarina, entre otras",
+      "octava": "Familia Ovalle Quiñones"
+    },
+    "donaciones": [
+      "Juego de alhajas - Srtas. Kristel y Milagros Vidal Castro",
+      "Mantos para la Virgen - Srta. Silvia Fernandez Vidal y madre; Dr. Frank Damián López y familia; Hermanitos Declán y Enzo Vivar Cordova; Sra. Simona Sifuentes de Hatto; Familias Cordova Valverde y Romero Estrada",
+      "Coronas para la Virgen y el Niño - Sra. Teodocia Escudero e hijos",
+      "Arreglos florales - Hermanos Príncipe Mezarina y Aranda Moralez",
+      "Manteles para altares - Sra. Bety Moreno Roque y familia"
+    ],
+    "artistas": {
+      "bandas": [
+        "Banda Armonia Swing Star Yanahirca (ASSYBAND)",
+        "Banda Orquesta Provincial Sihuas (BOPS)",
+        "Banda Virgen María de las Nieves"
+      ],
+      "solistas": [
+      {
+        "nombre": "Anita Fajardo",
+        "descripcion": "Reconocida cantante del Chimaychi a nivel nacional; una artista que llena de orgullo a Sihuas y que junto a su orquesta nos hará bailar y vibrar con su talento y carisma.",
+        "presentacion": {
+          "fecha": "2025-08-04",
+          "hora": "23:00",
+          "lugar": "Plaza de Armas de Sihuas",
+          "detalles": "Presentación especial como parte de las celebraciones de Vísperas"
+        }
+      },
+      {
+        "nombre": "Nel Santiago",
+        "descripcion": "Artista invitado que participará en la Verbena Popular del Rompe.",
+        "presentacion": {
+          "fecha": "2025-08-03",
+          "hora": "22:00",
+          "lugar": "Plaza de Armas de Sihuas",
+          "detalles": "Participación en la Verbena popular al ritmo de la 'Gran Banda Assyband'"
+        }
+      },
+      {
+        "nombre": "Jilguerito Sihuasino",
+        "descripcion": "Artista local que participará en la Verbena Popular del Rompe.",
+        "presentacion": {
+          "fecha": "2025-08-03",
+          "hora": "22:00",
+          "lugar": "Plaza de Armas de Sihuas",
+          "detalles": "Participación en la Verbena popular al ritmo de la 'Gran Banda Assyband'"
+        }
+      },
+      {
+        "nombre": "Lupita Matos",
+        "descripcion": "Artista con presentación estelar en la Verbena Popular del Rompe.",
+        "presentacion": {
+          "fecha": "2025-08-03",
+          "hora": "22:00",
+          "lugar": "Plaza de Armas de Sihuas",
+          "detalles": "Presentación estelar en la Verbena popular, marco musical 'Son de Sihuas', sonido profesional 'Studio 92'"
+        }
+      },
+      {
+        "nombre": "Soledad Caushi",
+        "descripcion": "Artista principal que se presentará el Día Central de la Fiesta.",
+        "presentacion": {
+          "fecha": "2025-08-05",
+          "hora": "16:00",
+          "lugar": "Plaza de Armas de Sihuas",
+          "detalles": "Presentación estelar junto a Los Ríos Orquesta, ofrecida a los Priostes como muestra del cariño y aprecio por sus sobrinos de la familia Vidal, hacia su querido Tío José Vidal Colchado, esposa e hijos, amenizado por el sonido Profesional de 'Studio 92'"
+        }
+      }
+    ],
+      "grupos": [
+        {
+          "nombre": "Los Ríos Orquesta",
+          "descripcion": "Agrupación musical que acompañará a Soledad Caushi en su presentación estelar del Día Central.",
+          "presentacion": {
+            "fecha": "2025-08-05",
+            "hora": "16:00",
+            "lugar": "Plaza de Armas de Sihuas",
+            "detalles": "Presentación junto a Soledad Caushi, ofrecida a los Priostes como muestra del cariño de la familia Vidal, con sonido profesional 'Studio 92'"
+          }
+        },
+        {
+          "nombre": "Son de Sihuas",
+          "descripcion": "Marco musical que acompañará a Lupita Matos durante su presentación estelar en el Rompe.",
+          "presentacion": {
+            "fecha": "2025-08-03",
+            "hora": "22:00",
+            "lugar": "Plaza de Armas de Sihuas",
+            "detalles": "Acompañamiento musical para Lupita Matos durante la Verbena Popular del Rompe, con sonido profesional 'Studio 92'"
+          }
+        },
+        {
+          "nombre": "Los Huancas de Pomabamba",
+          "descripcion": "Grupo tradicional que se presentará en la madrugada del Día Central.",
+          "presentacion": {
+            "fecha": "2025-08-05",
+            "hora": "05:30",
+            "lugar": "Plaza de Armas de Sihuas",
+            "detalles": "Presentación ofrecida por su devota: Licenciada Juana Sandoval Bolaños y familia, como parte de los actos de alborada del Día Central"
+          }
+        }
+      ]
+    },
+    "significado_quinquenio": "La celebración del Quinquenio (cada 5 años) tiene especial significado porque:\n- La imagen de la Virgen desciende de su trono después de diez años (el último descenso fue en 2015)\n- Es ocasión para expresar gratitud por las bendiciones recibidas\n- Renueva el compromiso de fe de la comunidad\n- Reúne a los sihuasinos dispersos por todo el mundo\n- Mantiene vivas las tradiciones culturales y religiosas"
+  },
+  "disclaimer": {
+    "normas": [
+      "Se invita a los asistentes a participar con respeto y devoción.",
+      "No se permite el consumo de alcohol dentro de templos y espacios religiosos.",
+      "Mantener limpio el espacio público durante y después de las actividades.",
+      "No portar objetos peligrosos, especialmente durante las procesiones y eventos masivos.",
+      "Seguir las indicaciones del personal de seguridad y organización durante todos los eventos."
+    ],
+    "recomendaciones": [
+      "Llegar con anticipación a los actos centrales por la alta afluencia de público.",
+      "Vestir adecuadamente para las actividades religiosas (modestia en el vestir).",
+      "Respetar los espacios designados para cada actividad.",
+      "Estar atentos a los horarios ya que algunas actividades pueden sufrir ajustes por condiciones climáticas o logísticas.",
+      "Participar con alegría pero manteniendo el orden durante todas las celebraciones."
+    ]
+  },
+  "creditos": {
+    "organizadores": "Comité Central de la Festividad Patronal en homenaje a nuestra 'Santísima Virgen María de las Nieves Quinquenio 2025'",
+    "colaboradores": [
+      "Parroquia local",
+      "Hermandad Virgen María de las Nieves",
+      "Municipalidad Provincial de Sihuas",
+      "Subprefectura Provincial",
+      "Policía Nacional del Perú",
+      "Instituciones educativas participantes",
+      "Familias priostes y devotos"
+    ],
+    "nota_final": "El Sihuasino es un asistente virtual inteligente creado por el equipo de ConectaYa.pe."
+  }
+}

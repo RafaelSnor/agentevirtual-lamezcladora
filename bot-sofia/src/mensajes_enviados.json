@@ -1,0 +1,12 @@
+{
+  "51991893321@s.whatsapp.net": {
+    "ultima_fecha_envio": "2025-07-23 15:38:16",
+    "mensaje": {
+      "texto": "El Restaurante LAS CHOZAS DE GAYAJ te invita a celebrar la fiesta patronal. ¡Ven y disfruta! 📍",
+      "imagen": "src/imag_publi/Chozas.jpeg",
+      "enlace": "",
+      "activo": true,
+      "intervalo_envio_min": 2
+    }
+  }
+}

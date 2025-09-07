@@ -1,0 +1,25 @@
+{
+  "frecuencia_minima_dias": 2,
+  "rango_horario": { "inicio": 9, "fin": 20 },
+  "solo_una_vez": false,
+  "enviar_a_todos": false,
+  "limite_envios_por_ejecucion": 10,
+  "delay_entre_mensajes_ms": 1500,
+  "mensajes": [
+    {
+      "texto": "¡No te pierdas la Festividad Patronal Virgen María de las Nieves! 🎉",
+      "imagen": null,
+      "enlace": "https://sihuasino.com",
+      "activo": false,
+      "intervalo_envio_min": 1
+    },
+    {
+      "texto": "El Restaurante LAS CHOZAS DE GAYAJ te invita a celebrar la fiesta patronal. ¡Ven y disfruta! 📍",
+      "imagen": "src/imag_publi/Chozas.jpeg",
+      "enlace": "",
+      "activo": false,
+      "intervalo_envio_min": 2
+    }
+  ],
+  "numeros_destino": ["51991893321@s.whatsapp.net"]
+} 
